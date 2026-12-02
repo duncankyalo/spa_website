@@ -1,0 +1,10 @@
+cat << 'EOF' > .gitignore
+dot/
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+media/
+staticfiles/
+.env
+EOF
